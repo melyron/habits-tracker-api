@@ -1,0 +1,14 @@
+.idea/
+.vscode/
+
+.env
+.env.local
+
+tests/
+**.test.ts
+
+package-lock.json
+.tsbuildinfo
+
+dist/
+node_modules/

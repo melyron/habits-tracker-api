@@ -1,0 +1,69 @@
+{
+    "compilerOptions": {
+        /* Basic Settings */
+        "target": "ES2023",
+        "lib": ["ES2023"],
+        "module": "nodenext",
+        "moduleResolution": "nodenext",
+        "baseUrl": "./src",
+        "outDir": "./dist",
+
+        /* Module Compatibility */
+        "esModuleInterop": true,
+        "allowSyntheticDefaultImports": true,
+        "resolvePackageJsonExports": true,
+        "resolveJsonModule": true,
+
+        /* Strict Type Checking */
+        "strict": true,
+        "noImplicitAny": true,
+        "strictNullChecks": true,
+        "strictFunctionTypes": true,
+        "strictBindCallApply": true,
+        "strictPropertyInitialization": false,
+        "alwaysStrict": true,
+        "exactOptionalPropertyTypes": true,
+
+        /* Additional Checks */
+        "noUnusedLocals": true,
+        "noUnusedParameters": true,
+        "noFallthroughCasesInSwitch": true,
+        "noUncheckedIndexedAccess": true,
+        "noImplicitOverride": true,
+        "noPropertyAccessFromIndexSignature": true,
+
+        /* Code Generation */
+        "declaration": true,
+        "declarationMap": true,
+        "sourceMap": true,
+        "removeComments": true,
+        "inlineSources": true,
+
+        /* Experimental Features */
+        "emitDecoratorMetadata": true,
+        "experimentalDecorators": true,
+
+        /* Performance */
+        "incremental": true,
+        "tsBuildInfoFile": "./.tsbuildinfo",
+
+        /* Code Quality */
+        "forceConsistentCasingInFileNames": true,
+        "skipLibCheck": true,
+
+        /* Module Isolation */
+        "isolatedModules": true
+    },
+
+    "include": [
+        "src/**/*"
+    ],
+
+    "exclude": [
+        "node_modules",
+        "dist",
+        "build",
+        "**/*.test.ts",
+        "**/*.spec.ts"
+    ]
+}
